@@ -228,8 +228,9 @@ export default function Dashboard() {
               <h2 className="font-semibold text-gray-900 mb-4">Venue Occupancy Today</h2>
               <div className="space-y-3">
                 {[
-                  { name: "Grand Terrace", pct: 85, color: "bg-teal-500" },
-                  { name: "Sky Lounge",    pct: 60, color: "bg-blue-500" },
+                  { name: "Main Hall", pct: 100, color: "bg-teal-500" },
+                  { name: "Lawn",    pct: 60, color: "bg-blue-500" },
+                  { name: "Abhaneri ( Heritage Wedding Destination) ",    pct: 0, color: "bg-blue-500" },
                   { name: "Garden Arena",  pct: 40, color: "bg-purple-500" },
                 ].map(v => (
                   <div key={v.name}>

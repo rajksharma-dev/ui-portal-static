@@ -78,8 +78,8 @@ interface Venue{id?:number;venueName:string;venueType:string;capacity:string;des
 function VenuesTab(){
   const blank:Venue={venueName:"",venueType:"",capacity:"",description:"",openTime:"09:00",closeTime:"22:00",status:"active"};
   const [venues,setVenues]=useState<Venue[]>([
-    {id:1,venueName:"Grand Terrace",venueType:"Indoor Hall",  capacity:"200",description:"Elegant banquet hall with chandeliers",   openTime:"09:00",closeTime:"23:00",status:"active"},
-    {id:2,venueName:"Sky Lounge",   venueType:"Rooftop",      capacity:"80", description:"Rooftop lounge with panoramic city views",openTime:"16:00",closeTime:"00:00",status:"active"},
+    {id:1,venueName:"Main Hall",venueType:"Indoor Hall",  capacity:"200",description:"Elegant banquet hall with chandeliers",   openTime:"09:00",closeTime:"23:00",status:"active"},
+    {id:2,venueName:"Lawn",   venueType:"Outdoor Ground",      capacity:"80", description:"Rooftop lounge with panoramic city views",openTime:"16:00",closeTime:"00:00",status:"active"},
     {id:3,venueName:"Garden Arena", venueType:"Outdoor Ground",capacity:"400",description:"Sprawling outdoor event ground",          openTime:"08:00",closeTime:"22:00",status:"active"},
   ]);
   const [show,setShow]=useState(false);

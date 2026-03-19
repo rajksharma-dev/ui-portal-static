@@ -369,7 +369,7 @@ export default function SidebarLayout() {
               </svg>
             </div>
             <span className="text-sm font-bold text-gray-900">
-              Kasturi Bagh<span className="text-teal-600">Kasturi Bagh</span>
+              Kasturi<span className="text-teal-600">Bagh</span>
             </span>
           </div>
 

@@ -124,7 +124,7 @@ export default function AuthForm() {
           </div>
           <div className="leading-tight">
             <span className="block text-lg font-bold text-gray-900 tracking-tight">Manage<span className="text-indigo-600">Systems</span></span>
-            <span className="block text-[10px] text-gray-400 font-medium tracking-widest uppercase">Venue Platform : Revenue optimization system for under-utilized venues</span>
+            <span className="block text-[10px] text-gray-400 font-medium tracking-widest uppercase">Venue Platform</span>
           </div>
         </div>
 
@@ -134,7 +134,7 @@ export default function AuthForm() {
             <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
           </svg>
           <p className="text-xs text-amber-700 leading-relaxed">
-            <span className="font-semibold">Demo mode</span> — use any email and password <code className="bg-amber-100 px-1 rounded font-mono">demo1234</code>
+            <span className="font-semibold">Revenue optimization system for under-utilized venues</span>
           </p>
         </div>
 
